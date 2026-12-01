@@ -45,9 +45,8 @@ st.caption("Regression Machine Learning Project | Pipeline")
 
 # ---------------------------------------------------------
 # Data Collection
-# Keep insurance.csv in the same folder as this Python file.
 # ---------------------------------------------------------
-dataset_path = Path("C:\\Users\\admin\\Desktop\\Tops Technology\\Machine Learning\\data set\\0 Projects\\0 Final Projects\\Project 7 - Pipeline - Medical Cost\\insurance.csv")
+dataset_path = Path("insurance.csv")
 
 if not dataset_path.exists():
     st.error(
